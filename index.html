@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerFit Gym - Transform Your Body & Mind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, .big-text {
+            font-family: 'Bebas Neue', cursive;
+            letter-spacing: 2px;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-red {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        
+        .gradient-blue {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+        
+        .gradient-orange {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+        }
+        
+        .gradient-purple {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .text-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .slide-up {
+            animation: slideUp 0.8s ease-out;
+        }
+        
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(60px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .zoom-in {
+            animation: zoomIn 0.6s ease-out;
+        }
+        
+        @keyframes zoomIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        
+        .bounce-slow {
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        .hover-grow {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .hover-grow:hover {
+            transform: scale(1.08) rotate(2deg);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+        }
+        
+        .neon-border {
+            box-shadow: 0 0 20px rgba(102, 126, 234, 0.5);
+        }
+        
+        .neon-border:hover {
+            box-shadow: 0 0 40px rgba(102, 126, 234, 0.8);
+        }
+        
+        .overlay-dark {
+            background: rgba(0, 0, 0, 0.6);
+        }
+        
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        .counter {
+            font-size: 3.5rem;
+            font-weight: 900;
+        }
+        
+        @keyframes shimmer {
+            0% { background-position: -1000px 0; }
+            100% { background-position: 1000px 0; }
+        }
+        
+        .shimmer {
+            animation: shimmer 3s infinite;
+            background: linear-gradient(to right, #667eea 0%, #764ba2 50%, #667eea 100%);
+            background-size: 1000px 100%;
+        }
+        
+        .pulse-ring {
+            animation: pulseRing 2s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite;
+        }
+        
+        @keyframes pulseRing {
+            0% { transform: scale(0.8); opacity: 1; }
+            100% { transform: scale(1.5); opacity: 0; }
+        }
+        
+        .rotate-slow {
+            animation: rotate 20s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-gray-900/95 backdrop-blur-md z-50 border-b border-purple-500/30">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <i class="fas fa-dumbbell text-4xl text-purple-500"></i>
+                    <span class="text-3xl font-bold text-gradient big-text">POWERFIT</span>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-purple-500 transition duration-300 font-semibold text-sm uppercase tracking-wider">Home</a>
+                    <a href="#about" class="text-gray-300 hover:text-purple-500 transition duration-300 font-semibold text-sm uppercase tracking-wider">About</a>
+                    <a href="#classes" class="text-gray-300 hover:text-purple-500 transition duration-300 font-semibold text-sm uppercase tracking-wider">Classes</a>
+                    <a href="#trainers" class="text-gray-300 hover:text-purple-500 transition duration-300 font-semibold text-sm uppercase tracking-wider">Trainers</a>
+                    <a href="#pricing" class="text-gray-300 hover:text-purple-500 transition duration-300 font-semibold text-sm uppercase tracking-wider">Pricing</a>
+                    <a href="#contact" class="text-gray-300 hover:text-purple-500 transition duration-300 font-semibold text-sm uppercase tracking-wider">Contact</a>
+                    <button class="gradient-purple text-white px-8 py-3 rounded-full font-bold uppercase text-sm hover-grow neon-border">
+                        Join Now
+                    </button>
+                </div>
+                
+                <button class="md:hidden text-3xl text-purple-500">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-20 min-h-screen flex items-center parallax-bg" style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600');">
+        <div class="absolute inset-0 overlay-dark"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl">
+                <div class="mb-6 slide-up">
+                    <span class="bg-purple-500 text-white px-6 py-2 rounded-full text-sm font-bold uppercase tracking-wider">
+                        #1 Fitness Center
+                    </span>
+                </div>
+                <h1 class="text-7xl md:text-8xl font-black mb-6 slide-up big-text" style="animation-delay: 0.2s;">
+                    TRANSFORM YOUR<br>
+                    <span class="text-gradient">BODY & MIND</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-10 text-gray-300 slide-up" style="animation-delay: 0.4s;">
+                    Push your limits. Break your barriers. Achieve greatness.<br>Join the PowerFit family today!
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6 slide-up" style="animation-delay: 0.6s;">
+                    <button class="gradient-purple text-white px-10 py-5 rounded-full text-lg font-bold uppercase tracking-wider hover-grow neon-border">
+                        <i class="fas fa-bolt mr-2"></i> Start Free Trial
+                    </button>
+                    <button class="bg-transparent border-2 border-white hover:bg-white hover:text-gray-900 text-white px-10 py-5 rounded-full text-lg font-bold uppercase tracking-wider transition duration-300">
+                        <i class="fas fa-play-circle mr-2"></i> Watch Video
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Stats -->
+    </section>
+    <section>
+        
+    </section>
+  
+
+    <!-- Features Section -->
+    <section class="py-24 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-10 card-hover bg-gradient-to-br from-purple-900 to-gray-800 rounded-3xl">
+                    <div class="relative inline-block mb-6">
+                        <div class="absolute inset-0 gradient-purple rounded-full blur-xl opacity-50 pulse-ring"></div>
+                        <div class="relative gradient-purple w-24 h-24 rounded-full flex items-center justify-center mx-auto">
+                            <i class="fas fa-dumbbell text-4xl text-white"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-4 big-text">PREMIUM EQUIPMENT</h3>
+                    <p class="text-gray-300 text-lg">State-of-the-art machines and free weights for every workout style.</p>
+                </div>
+                
+                <div class="text-center p-10 card-hover bg-gradient-to-br from-pink-900 to-gray-800 rounded-3xl">
+                    <div class="relative inline-block mb-6">
+                        <div class="absolute inset-0 gradient-red rounded-full blur-xl opacity-50 pulse-ring"></div>
+                        <div class="relative gradient-red w-24 h-24 rounded-full flex items-center justify-center mx-auto">
+                            <i class="fas fa-users text-4xl text-white"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-4 big-text">EXPERT TRAINERS</h3>
+                    <p class="text-gray-300 text-lg">Certified professionals dedicated to your fitness journey and success.</p>
+                </div>
+                
+                <div class="text-center p-10 card-hover bg-gradient-to-br from-blue-900 to-gray-800 rounded-3xl">
+                    <div class="relative inline-block mb-6">
+                        <div class="absolute inset-0 gradient-blue rounded-full blur-xl opacity-50 pulse-ring"></div>
+                        <div class="relative gradient-blue w-24 h-24 rounded-full flex items-center justify-center mx-auto">
+                            <i class="fas fa-clock text-4xl text-white"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-4 big-text">24/7 ACCESS</h3>
+                    <p class="text-gray-300 text-lg">Work out on your schedule with round-the-clock gym access.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="mb-6">
+                        <span class="gradient-purple text-white px-6 py-2 rounded-full text-sm font-bold uppercase tracking-wider">
+                            About PowerFit
+                        </span>
+                    </div>
+                    <h2 class="text-6xl font-black mb-8 big-text">
+                        WE ARE MORE THAN JUST A <span class="text-gradient">GYM</span>
+                    </h2>
+                    <p class="text-xl text-gray-300 mb-6 leading-relaxed">
+                        Founded in 2014, PowerFit has been transforming lives through fitness. We're not just about building muscles; we're about building confidence, discipline, and a community of winners.
+                    </p>
+                    <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                        Our world-class facilities, expert trainers, and supportive community create the perfect environment for you to achieve your goals, whether you're a beginner or a seasoned athlete.
+                    </p>
+                    <div class="grid grid-cols-3 gap-6 mb-8">
+                        <div>
+                            <div class="text-5xl font-black text-gradient mb-2 big-text">5000+</div>
+                            <div class="text-gray-400 font-semibold uppercase text-sm">Active Members</div>
+                        </div>
+                        <div>
+                            <div class="text-5xl font-black text-gradient mb-2 big-text">50+</div>
+                            <div class="text-gray-400 font-semibold uppercase text-sm">Expert Trainers</div>
+                        </div>
+                        <div>
+                            <div class="text-5xl font-black text-gradient mb-2 big-text">100%</div>
+                            <div class="text-gray-400 font-semibold uppercase text-sm">Satisfaction</div>
+                        </div>
+                    </div>
+                    <button class="gradient-purple text-white px-10 py-4 rounded-full text-lg font-bold uppercase tracking-wider hover-grow neon-border">
+                        Learn More
+                    </button>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800" alt="Gym Interior" class="rounded-3xl shadow-2xl hover-grow">
+                    <div class="absolute -bottom-8 -left-8 gradient-purple p-8 rounded-3xl shadow-2xl">
+                        <div class="text-5xl font-black text-white mb-2 big-text">10+</div>
+                        <div class="text-white font-semibold uppercase text-sm">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Section -->
+    <section id="classes" class="py-24 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="gradient-purple text-white px-6 py-2 rounded-full text-sm font-bold uppercase tracking-wider inline-block mb-6">
+                    Our Classes
+                </span>
+                <h2 class="text-6xl font-black mb-6 big-text">
+                    FIND YOUR <span class="text-gradient">PERFECT</span> CLASS
+                </h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+                    From high-intensity training to mindful yoga, we offer diverse classes for every fitness level
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Class 1 -->
+                <div class="relative overflow-hidden rounded-3xl card-hover group">
+                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500" alt="CrossFit" class="w-full h-80 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-purple-900 via-purple-900/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <i class="fas fa-fire text-red-500"></i>
+                            <span class="text-sm font-bold uppercase">High Intensity</span>
+                        </div>
+                        <h3 class="text-3xl font-black mb-2 big-text">CROSSFIT</h3>
+                        <p class="text-gray-300 mb-4">Build strength and endurance</p>
+                        <button class="bg-white text-gray-900 px-6 py-2 rounded-full font-bold text-sm uppercase hover-grow">
+                            Book Class
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Class 2 -->
+                <div class="relative overflow-hidden rounded-3xl card-hover group">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=500" alt="Yoga" class="w-full h-80 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-blue-900 via-blue-900/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <i class="fas fa-spa text-green-400"></i>
+                            <span class="text-sm font-bold uppercase">Relaxation</span>
+                        </div>
+                        <h3 class="text-3xl font-black mb-2 big-text">YOGA</h3>
+                        <p class="text-gray-300 mb-4">Flexibility and inner peace</p>
+                        <button class="bg-white text-gray-900 px-6 py-2 rounded-full font-bold text-sm uppercase hover-grow">
+                            Book Class
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Class 3 -->
+                <div class="relative overflow-hidden rounded-3xl card-hover group">
+                    <img src="https://images.unsplash.com/photo-1549576490-b0b4831ef60a?w=500" alt="Boxing" class="w-full h-80 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-red-900 via-red-900/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <i class="fas fa-bolt text-yellow-400"></i>
+                            <span class="text-sm font-bold uppercase">Combat</span>
+                        </div>
+                        <h3 class="text-3xl font-black mb-2 big-text">BOXING</h3>
+                        <p class="text-gray-300 mb-4">Power and technique training</p>
+                        <button class="bg-white text-gray-900 px-6 py-2 rounded-full font-bold text-sm uppercase hover-grow">
+                            Book Class
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Class 4 -->
+                <div class="relative overflow-hidden rounded-3xl card-hover group">
+                    <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=500" alt="Spinning" class="w-full h-80 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-orange-900 via-orange-900/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <i class="fas fa-bicycle text-blue-400"></i>
+                            <span class="text-sm font-bold uppercase">Cardio</span>
+                        </div>
+                        <h3 class="text-3xl font-black mb-2 big-text">SPINNING</h3>
+                        <p class="text-gray-300 mb-4">High-energy cycling workout</p>
+                        <button class="bg-white text-gray-900 px-6 py-2 rounded-full font-bold text-sm uppercase hover-grow">
+                            Book Class
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Class 5 -->
+                <div class="relative overflow-hidden rounded-3xl card-hover group">
+                    <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=500" alt="Pilates" class="w-full h-80 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-pink-900 via-pink-900/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <i class="fas fa-star text-pink-400"></i>
+                            <span class="text-sm font-bold uppercase">Core</span>
+                        </div>
+                        <h3 class="text-3xl font-black mb-2 big-text">PILATES</h3>
+                        <p class="text-gray-300 mb-4">Core strength and stability</p>
+                        <button class="bg-white text-gray-900 px-6 py-2 rounded-full font-bold text-sm uppercase hover-grow">
+                            Book Class
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Class 6 -->
+                <div class="relative overflow-hidden rounded-3xl card-hover group">
+                    <img src="https://images.unsplash.com/photo-1623874514711-0f321325f318?w=500" alt="HIIT" class="w-full h-80 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-purple-900 via-purple-900/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <i class="fas fa-fire-flame-curved text-orange-400"></i>
+                            <span class="text-sm font-bold uppercase">Intense</span>
+                        </div>
+                        <h3 class="text-3xl font-black mb-2 big-text">HIIT</h3>
+                        <p class="text-gray-300 mb-4">Maximum calorie burn</p>
+                        <button class="bg-white text-gray-900 px-6 py-2 rounded-full font-bold text-sm uppercase hover-grow">
+                            Book Class
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Class 7 -->
+                <div class="relative overflow-hidden rounded-3xl card-hover group">
+                    <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=500" alt="Zumba" class="w-full h-80 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-yellow-900 via-yellow-900/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <i class="fas fa-music text-purple-400"></i>
+                            <span class="text-sm font-bold uppercase">Dance</span>
+                        </div>
+                        <h3 class="text-3xl font-black mb-2 big-text">ZUMBA</h3>
+                        <p class="text-gray-300 mb-4">Dance your way to fitness</p>
+                        <button class="bg-white text-gray-900 px-6 py-2 rounded-full font-bold text-sm uppercase hover-grow">
+                            Book Class
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Class 8 -->
+                <div class="relative overflow-hidden rounded-3xl card-hover group">
+                    <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=500" alt="Powerlifting" class="w-full h-80 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <i class="fas fa-dumbbell text-gray-400"></i>
+                            <span class="text-sm font-bold uppercase">Strength</span>
+                        </div>
+                        <h3 class="text-3xl font-black mb-2 big-text">POWERLIFTING</h3>
+                        <p class="text-gray-300 mb-4">Build maximum strength</p>
+                        <button class="bg-white text-gray-900 px-6 py-2 rounded-full font-bold text-sm uppercase hover-grow">
+                            Book Class
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="py-24 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="gradient-purple text-white px-6 py-2 rounded-full text-sm font-bold uppercase tracking-wider inline-block mb-6">
+                    Meet The Team
+                </span>
+                <h2 class="text-6xl font-black mb-6 big-text">
+                    OUR EXPERT <span class="text-gradient">TRAINERS</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+                    Certified professionals passionate about helping you achieve your fitness goals
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Trainer 1 -->
+                <div class="relative group card-hover">
+                    <div class="relative overflow-hidden rounded-3xl">
+                        <img src="https://images.unsplash.com/photo-1567598508481-65985588e295?w=400" alt="Trainer" class="w-full h-96 object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-purple-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                    </div>
+                    <div class="mt-6 text-center">
+                        <h3 class="text-2xl font-black mb-2 big-text">MIKE JOHNSON</h3>
+                        <p class="text-purple-400 font-bold uppercase text-sm mb-4">CrossFit Specialist</p>
+                        <div class="flex justify-center gap-4">
+                            <a href="#" class="w-10 h-10 gradient-purple rounded-full flex items-center justify-center hover-grow">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 gradient-purple rounded-full flex items-center justify-center hover-grow">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 gradient-purple rounded-full flex items-center justify-center hover-grow">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Trainer 2 -->
+                <div class="relative group card-hover">
+                    <div class="relative overflow-hidden rounded-3xl">
+                        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=400" alt="Trainer" class="w-full h-96 object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-pink-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                    </div>
+                    <div class="mt-6 text-center">
+                        <h3 class="text-2xl font-black mb-2 big-text">SARAH WILLIAMS</h3>
+                        <p class="text-pink-400 font-bold uppercase text-sm mb-4">Yoga Instructor</p>
+                        <div class="flex justify-center gap-4">
+                            <a href="#" class="w-10 h-10 gradient-red rounded-full flex items-center justify-center hover-grow">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 gradient-red rounded-full flex items-center justify-center hover-grow">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 gradient-red rounded-full flex items-center justify-center hover-grow">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Trainer 3 -->
+                <div class="relative group card-hover">
+                    <div class="relative overflow-hidden rounded-3xl">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400" alt="Trainer" class="w-full h-96 object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-blue-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                    </div>
+                    <div class="mt-6 text-center">
+                        <h3 class="text-2xl font-black mb-2 big-text">DAVID CHEN</h3>
+                        <p class="text-blue-400 font-bold uppercase text-sm mb-4">Boxing Coach</p>
+                        <div class="flex justify-center gap-4">
+                            <a href="#" class="w-10 h-10 gradient-blue rounded-full flex items-center justify-center hover-grow">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 gradient-blue rounded-full flex items-center justify-center hover-grow">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 gradient-blue rounded-full flex items-center justify-center hover-grow">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Trainer 4 -->
+                <div class="relative group card-hover">
+                    <div class="relative overflow-hidden rounded-3xl">
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400" alt="Trainer" class="w-full h-96 object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-orange-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                    </div>
+                    <div class="mt-6 text-center">
+                        <h3 class="text-2xl font-black mb-2 big-text">JESSICA BROWN</h3>
+                        <p class="text-orange-400 font-bold uppercase text-sm mb-4">HIIT Master</p>
+                        <div class="flex justify-center gap-4">
+                            <a href="#" class="w-10 h-10 gradient-orange rounded-full flex items-center justify-center hover-grow">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 gradient-orange rounded-full flex items-center justify-center hover-grow">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 gradient-orange rounded-full flex items-center justify-center hover-grow">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="relative py-32 parallax-bg" style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600');">
+        <div class="absolute inset-0 overlay-dark"></div>
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h2 class="text-6xl md:text-7xl font-black mb-8 big-text">
+                READY TO <span class="text-gradient shimmer">TRANSFORM?</span>
+            </h2>
+            <p class="text-2xl mb-12 text-gray-300 max-w-3xl mx-auto">
+                Join thousands of members who have already transformed their lives. Start your journey today!
+            </p>
+            <button class="gradient-purple text-white px-14 py-6 rounded-full text-xl font-black uppercase tracking-wider hover-grow neon-border">
+                <i class="fas fa-rocket mr-3"></i> Get Started Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-24 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="gradient-purple text-white px-6 py-2 rounded-full text-sm font-bold uppercase tracking-wider inline-block mb-6">
+                    Membership Plans
+                </span>
+                <h2 class="text-6xl font-black mb-6 big-text">
+                    CHOOSE YOUR <span class="text-gradient">PLAN</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+                    Flexible membership options to fit your lifestyle and budget
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Basic Plan -->
+                <div class="bg-gray-900 p-10 rounded-3xl card-hover border-2 border-gray-700">
+                    <div class="text-center">
+                        <h3 class="text-3xl font-black mb-4 big-text">BASIC</h3>
+                        <div class="mb-8">
+                            <span class="text-6xl font-black text-gradient big-text">$29</span>
+                            <span class="text-gray-400">/month</span>
+                        </div>
+                        <ul class="space-y-4 mb-10 text-left">
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-green-400"></i>
+                                <span class="text-gray-300">Gym Access 24/7</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-green-400"></i>
+                                <span class="text-gray-300">Basic Equipment</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-green-400"></i>
+                                <span class="text-gray-300">Locker Room</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-green-400"></i>
+                                <span class="text-gray-300">Free WiFi</span>
+                            </li>
+                            <li class="flex items-center gap-3 opacity-30">
+                                <i class="fas fa-times text-red-400"></i>
+                                <span class="text-gray-300">Group Classes</span>
+                            </li>
+                            <li class="flex items-center gap-3 opacity-30">
+                                <i class="fas fa-times text-red-400"></i>
+                                <span class="text-gray-300">Personal Training</span>
+                            </li>
+                        </ul>
+                        <button class="w-full bg-gray-700 hover:bg-gray-600 text-white py-4 rounded-full font-bold uppercase tracking-wider transition">
+                            Choose Plan
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Premium Plan -->
+                <div class="gradient-purple p-10 rounded-3xl card-hover border-4 border-purple-400 relative transform scale-105">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-yellow-400 text-gray-900 px-6 py-2 rounded-full font-black text-sm uppercase">
+                        Most Popular
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-3xl font-black mb-4 big-text">PREMIUM</h3>
+                        <div class="mb-8">
+                            <span class="text-6xl font-black big-text">$59</span>
+                            <span class="text-gray-200">/month</span>
+                        </div>
+                        <ul class="space-y-4 mb-10 text-left">
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-yellow-400"></i>
+                                <span>Gym Access 24/7</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-yellow-400"></i>
+                                <span>All Equipment</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-yellow-400"></i>
+                                <span>Locker Room + Sauna</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-yellow-400"></i>
+                                <span>Unlimited Group Classes</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-yellow-400"></i>
+                                <span>Nutrition Guidance</span>
+                            </li>
+                            <li class="flex items-center gap-3 opacity-30">
+                                <i class="fas fa-times text-red-400"></i>
+                                <span>Personal Training</span>
+                            </li>
+                        </ul>
+                        <button class="w-full bg-white text-purple-600 py-4 rounded-full font-bold uppercase tracking-wider hover-grow">
+                            Choose Plan
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Elite Plan -->
+                <div class="bg-gray-900 p-10 rounded-3xl card-hover border-2 border-gray-700">
+                    <div class="text-center">
+                        <h3 class="text-3xl font-black mb-4 big-text">ELITE</h3>
+                        <div class="mb-8">
+                            <span class="text-6xl font-black text-gradient big-text">$99</span>
+                            <span class="text-gray-400">/month</span>
+                        </div>
+                        <ul class="space-y-4 mb-10 text-left">
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-green-400"></i>
+                                <span class="text-gray-300">Everything in Premium</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-green-400"></i>
+                                <span class="text-gray-300">VIP Lounge Access</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-green-400"></i>
+                                <span class="text-gray-300">4 Personal Training Sessions</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-green-400"></i>
+                                <span class="text-gray-300">Custom Meal Plans</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-green-400"></i>
+                                <span class="text-gray-300">Body Composition Analysis</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fas fa-check text-green-400"></i>
+                                <span class="text-gray-300">Priority Booking</span>
+                            </li>
+                        </ul>
+                        <button class="w-full bg-gray-700 hover:bg-gray-600 text-white py-4 rounded-full font-bold uppercase tracking-wider transition">
+                            Choose Plan
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="gradient-purple text-white px-6 py-2 rounded-full text-sm font-bold uppercase tracking-wider inline-block mb-6">
+                    Success Stories
+                </span>
+                <h2 class="text-6xl font-black mb-6 big-text">
+                    WHAT OUR MEMBERS <span class="text-gradient">SAY</span>
+                </h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-800 p-8 rounded-3xl card-hover">
+                    <div class="flex items-center mb-6">
+                        <img src="https://i.pravatar.cc/100?img=33" alt="Member" class="w-16 h-16 rounded-full mr-4 border-2 border-purple-500">
+                        <div>
+                            <h4 class="font-black text-xl big-text">ALEX MARTINEZ</h4>
+                            <div class="text-yellow-400 text-sm">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-lg leading-relaxed italic">
+                        "PowerFit changed my life! Lost 40 pounds in 6 months. The trainers are amazing and the community is so supportive. Best decision ever!"
+                    </p>
+                </div>
+                
+                <div class="bg-gray-800 p-8 rounded-3xl card-hover">
+                    <div class="flex items-center mb-6">
+                        <img src="https://i.pravatar.cc/100?img=44" alt="Member" class="w-16 h-16 rounded-full mr-4 border-2 border-purple-500">
+                        <div>
+                            <h4 class="font-black text-xl big-text">EMMA WILSON</h4>
+                            <div class="text-yellow-400 text-sm">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-lg leading-relaxed italic">
+                        "The variety of classes keeps me motivated. From yoga to HIIT, there's something for everyone. The facilities are top-notch!"
+                    </p>
+                </div>
+                
+                <div class="bg-gray-800 p-8 rounded-3xl card-hover">
+                    <div class="flex items-center mb-6">
+                        <img src="https://i.pravatar.cc/100?img=15" alt="Member" class="w-16 h-16 rounded-full mr-4 border-2 border-purple-500">
+                        <div>
+                            <h4 class="font-black text-xl big-text">JAMES TAYLOR</h4>
+                            <div class="text-yellow-400 text-sm">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-lg leading-relaxed italic">
+                        "24/7 access is a game changer for my schedule. Clean equipment, great atmosphere, and incredible results. Highly recommend!"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div>
+                    <span class="gradient-purple text-white px-6 py-2 rounded-full text-sm font-bold uppercase tracking-wider inline-block mb-6">
+                        Get In Touch
+                    </span>
+                    <h2 class="text-6xl font-black mb-8 big-text">
+                        START YOUR <span class="text-gradient">JOURNEY</span> TODAY
+                    </h2>
+                    <p class="text-xl text-gray-300 mb-10">
+                        Have questions? Want to schedule a tour? We're here to help you begin your transformation!
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="gradient-purple w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl mb-2 big-text">LOCATION</h4>
+                                <p class="text-gray-300">456 Fitness Avenue, Power District<br>Los Angeles, CA 90210</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="gradient-purple w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-phone text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl mb-2 big-text">PHONE</h4>
+                                <p class="text-gray-300">+1 (555) 987-6543</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="gradient-purple w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-envelope text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl mb-2 big-text">EMAIL</h4>
+                                <p class="text-gray-300">info@powerfitgym.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="gradient-purple w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-clock text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl mb-2 big-text">HOURS</h4>
+                                <p class="text-gray-300">Open 24/7 - We Never Close!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-900 p-10 rounded-3xl">
+                    <h3 class="text-3xl font-black mb-8 big-text">SEND US A MESSAGE</h3>
+                    <form class="space-y-6">
+                        <div>
+                            <input type="text" placeholder="Your Name" class="w-full px-6 py-4 rounded-xl bg-gray-800 border-2 border-gray-700 focus:border-purple-500 focus:outline-none transition text-white">
+                        </div>
+                        <div>
+                            <input type="email" placeholder="Your Email" class="w-full px-6 py-4 rounded-xl bg-gray-800 border-2 border-gray-700 focus:border-purple-500 focus:outline-none transition text-white">
+                        </div>
+                        <div>
+                            <input type="tel" placeholder="Phone Number" class="w-full px-6 py-4 rounded-xl bg-gray-800 border-2 border-gray-700 focus:border-purple-500 focus:outline-none transition text-white">
+                        </div>
+                        <div>
+                            <select class="w-full px-6 py-4 rounded-xl bg-gray-800 border-2 border-gray-700 focus:border-purple-500 focus:outline-none transition text-white">
+                                <option>Select Membership</option>
+                                <option>Basic Plan</option>
+                                <option>Premium Plan</option>
+                                <option>Elite Plan</option>
+                            </select>
+                        </div>
+                        <div>
+                            <textarea placeholder="Your Message" rows="4" class="w-full px-6 py-4 rounded-xl bg-gray-800 border-2 border-gray-700 focus:border-purple-500 focus:outline-none transition resize-none text-white"></textarea>
+                        </div>
+                        <button type="submit" class="w-full gradient-purple text-white py-4 rounded-xl font-bold uppercase tracking-wider hover-grow neon-border">
+                            <i class="fas fa-paper-plane mr-2"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <i class="fas fa-dumbbell text-4xl text-purple-500"></i>
+                        <span class="text-3xl font-bold text-gradient big-text">POWERFIT</span>
+                    </div>
+                    <p class="text-gray-400 mb-6">Transform your body and mind with PowerFit. Join our community today!</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-12 h-12 gradient-purple rounded-full flex items-center justify-center hover-grow">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 gradient-purple rounded-full flex items-center justify-center hover-grow">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 gradient-purple rounded-full flex items-center justify-center hover-grow">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 gradient-purple rounded-full flex items-center justify-center hover-grow">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-black mb-6 big-text">QUICK LINKS</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-purple-500 transition uppercase text-sm font-semibold">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-purple-500 transition uppercase text-sm font-semibold">About Us</a></li>
+                        <li><a href="#classes" class="text-gray-400 hover:text-purple-500 transition uppercase text-sm font-semibold">Classes</a></li>
+                        <li><a href="#trainers" class="text-gray-400 hover:text-purple-500 transition uppercase text-sm font-semibold">Trainers</a></li>
+                        <li><a href="#pricing" class="text-gray-400 hover:text-purple-500 transition uppercase text-sm font-semibold">Pricing</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-black mb-6 big-text">CLASSES</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-purple-500 transition uppercase text-sm font-semibold">CrossFit</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-purple-500 transition uppercase text-sm font-semibold">Yoga</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-purple-500 transition uppercase text-sm font-semibold">Boxing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-purple-500 transition uppercase text-sm font-semibold">HIIT</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-purple-500 transition uppercase text-sm font-semibold">Spinning</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-black mb-6 big-text">NEWSLETTER</h4>
+                    <p class="text-gray-400 mb-4 text-sm">Subscribe to get fitness tips and special offers!</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your Email" class="flex-1 px-4 py-3 rounded-l-xl bg-gray-800 border-2 border-gray-700 focus:border-purple-500 focus:outline-none transition text-white">
+                        <button class="gradient-purple px-6 rounded-r-xl hover-grow">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 PowerFit Gym. All Rights Reserved. Built with <i class="fas fa-heart text-red-500"></i> and <i class="fas fa-dumbbell text-purple-500"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" class="fixed bottom-8 right-8 w-14 h-14 gradient-purple rounded-full items-center justify-center hover-grow neon-border hidden z-50">
+        <i class="fas fa-arrow-up text-xl"></i>
+    </button>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll to top button
+        const scrollTopBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.remove('hidden');
+                scrollTopBtn.classList.add('flex');
+            } else {
+                scrollTopBtn.classList.add('hidden');
+                scrollTopBtn.classList.remove('flex');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'all 0.6s ease-out';
+            observer.observe(section);
+        });
+    </script>
+
+</body>
+</html>
